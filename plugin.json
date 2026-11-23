@@ -1,0 +1,24 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "learn-docs-poc",
+  "version": "0.1.0",
+  "description": "Answers Microsoft technology questions from official Microsoft Learn documentation and code samples, using the Microsoft Learn MCP server.",
+  "author": {
+    "name": "vrattantarora4-svg"
+  },
+  "extensions": {
+    "com.microsoft.copilot": {
+      "displayName": "Learn Docs POC",
+      "shortDescription": "Microsoft Learn docs and code samples",
+      "developer": {
+        "name": "vrattantarora4-svg",
+        "websiteUrl": "https://learn.microsoft.com",
+        "privacyUrl": "https://privacy.microsoft.com/privacystatement",
+        "termsOfUseUrl": "https://www.microsoft.com/servicesagreement"
+      },
+      "icons": {
+        "color": "./com.microsoft.copilot/color.png"
+      }
+    }
+  }
+}
